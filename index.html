@@ -14,169 +14,354 @@
       --muted: #a9b5d1;
       --border: rgba(245, 196, 81, 0.28);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
     body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: radial-gradient(circle at top, #132247 0%, var(--bg) 60%);
+      background: radial-gradient(circle at top, #102145 0%, var(--bg) 52%);
       color: var(--text);
       line-height: 1.6;
-      padding: 24px 16px 64px;
+      padding-bottom: 48px;
     }
-    .container { max-width: 900px; margin: 0 auto; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
     header {
       text-align: center;
-      padding: 28px 18px;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      background: rgba(15, 21, 36, 0.85);
-      margin-bottom: 24px;
+      padding: 46px 18px 34px;
+      border-bottom: 1px solid var(--border);
     }
+
     .badge {
       display: inline-block;
+      background: rgba(30, 107, 255, 0.18);
+      border: 1px solid var(--blue);
       color: var(--gold);
-      border: 1px solid var(--border);
-      padding: 4px 12px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 1.4px;
+      padding: 6px 14px;
       border-radius: 999px;
-      font-size: 12px;
-      letter-spacing: 1px;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
     }
-    h1 { font-size: 28px; color: #fff; margin-bottom: 6px; }
-    .tagline { color: var(--gold); font-weight: 600; margin-bottom: 14px; }
-    .socials { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-    .btn {
-      display: inline-block;
+
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: #ffffff;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .tagline {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .btn-social {
       text-decoration: none;
       color: #fff;
-      background: var(--blue);
-      padding: 10px 16px;
+      background: var(--card);
+      border: 1px solid var(--blue);
+      padding: 9px 16px;
       border-radius: 10px;
+      font-size: 0.9rem;
       font-weight: 600;
-      font-size: 14px;
+      transition: 0.2s;
     }
-    .btn-gold { background: var(--gold); color: #07090f; }
+
+    .btn-social:hover {
+      background: var(--blue);
+      border-color: var(--gold);
+    }
+
     section {
+      margin-top: 40px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--gold);
+      margin-bottom: 16px;
+      border-left: 4px solid var(--blue);
+      padding-left: 12px;
+    }
+
+    /* Episode Grid */
+    .episode-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .episode-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px;
-      margin-bottom: 22px;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
     }
-    h2 {
-      font-size: 20px;
-      color: var(--gold);
-      margin-bottom: 14px;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-      padding-bottom: 8px;
+
+    .episode-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      background: #0b101d;
     }
-    .crew-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-      gap: 10px;
-    }
-    .crew-card {
-      background: rgba(7, 9, 15, 0.7);
-      border: 1px solid rgba(30, 107, 255, 0.35);
-      border-radius: 12px;
-      padding: 12px;
-      text-align: center;
-      font-weight: 700;
-    }
-    .merch-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-    .merch-card {
-      background: rgba(7, 9, 15, 0.75);
-      border: 1px solid var(--border);
-      border-radius: 14px;
+
+    .episode-info {
       padding: 16px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+      flex-grow: 1;
     }
-    .price { color: var(--gold); font-weight: 700; font-size: 16px; margin-top: 4px; }
-    .muted { color: var(--muted); font-size: 14px; }
-    .wa-note {
-      background: rgba(30, 107, 255, 0.12);
-      border: 1px solid rgba(245, 196, 81, 0.35);
-      border-radius: 14px;
-      padding: 14px 16px;
+
+    .episode-info h3 {
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 6px;
     }
-    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 12px; }
+
+    .episode-info p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 14px;
+    }
+
+    /* Grid 7 Kru */
+    .crew-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+      gap: 10px;
+    }
+
+    .crew-card {
+      background: var(--card);
+      border: 1px solid rgba(30, 107, 255, 0.35);
+      border-radius: 12px;
+      padding: 14px 10px;
+      text-align: center;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.8px;
+    }
+
+    /* Grid Merchandise */
+    .merch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .merch-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .merch-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      background: #0b101d;
+    }
+
+    .merch-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .merch-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .merch-price {
+      color: var(--gold);
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin: 6px 0 14px;
+    }
+
+    .btn-buy {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+    }
+
+    .btn-buy:hover {
+      background: #1454d1;
+      border-color: var(--gold);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="badge">RIFQ ANIME COMEDY</div>
-      <h1>RIFQ OFFICIAL</h1>
-      <p class="tagline">WE CREATE, WE ENTERTAIN! • Satu Dunia Cerita, Banyak Hiburan!</p>
-      <div class="socials">
-        <a class="btn" href="https://youtube.com/@rifqofficial03" target="_blank" rel="noopener">YouTube</a>
-        <a class="btn" href="https://instagram.com/rifq_official03" target="_blank" rel="noopener">Instagram</a>
-        <a class="btn" href="https://tiktok.com/@rifq.official2" target="_blank" rel="noopener">TikTok</a>
-        <a class="btn" href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
-      </div>
-    </header>
 
-    <section>
-      <h2>7 Kru Karakter</h2>
+  <header>
+    <div class="container">
+      <div class="badge">OFFICIAL WEBSITE</div>
+      <h1>RIFQ <span>OFFICIAL</span></h1>
+      <p class="tagline">WE CREATE, WE ENTERTAIN!</p>
+      <div class="socials">
+        <a class="btn-social" href="https://www.youtube.com/@rifqofficial03" target="_blank">YouTube</a>
+        <a class="btn-social" href="https://www.tiktok.com/@rifq.official2" target="_blank">TikTok</a>
+        <a class="btn-social" href="https://www.instagram.com/rifq_official03" target="_blank">Instagram</a>
+        <a class="btn-social" href="https://www.facebook.com/" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="episode">
+      <h2>Episode Terbaru</h2>
+      <div class="episode-grid" id="episode-list"></div>
+    </section>
+
+    <section id="kru">
+      <h2>7 Kru RIFQ OFFICIAL</h2>
       <div class="crew-grid">
         <div class="crew-card">RIF</div>
         <div class="crew-card">NARA</div>
+        <div class="crew-card">RAKA</div>
+        <div class="crew-card">YUKI</div>
         <div class="crew-card">AISYA</div>
         <div class="crew-card">BIMO</div>
-        <div class="crew-card">YUKI</div>
-        <div class="crew-card">RAKA</div>
         <div class="crew-card">KIKO</div>
       </div>
     </section>
 
     <section id="merchant">
-      <h2>Merchant RIFQ OFFICIAL</h2>
-      <div class="merch-grid">
-        <div class="merch-card">
-          <div>
-            <strong>Kaos Rifq Official</strong>
-            <div class="price">Rp 120.000</div>
-            <p class="muted">Bahan katun nyaman, edisi kru RIFQ OFFICIAL.</p>
-          </div>
-          <a class="btn btn-gold" href="https://wa.me/6288804399247?text=Halo%20RIFQ%20OFFICIAL%2C%20saya%20mau%20pesan%20Kaos%20Rifq%20Official.%20Mohon%20info%20stok%20%26%20cara%20bayar%20resmi." target="_blank" rel="noopener">Pesan via WA</a>
-        </div>
-
-        <div class="merch-card">
-          <div>
-            <strong>Hoodie RIF Edition</strong>
-            <div class="price">Rp 250.000</div>
-            <p class="muted">Desain biru-hitam-emas dengan logo resmi.</p>
-          </div>
-          <a class="btn btn-gold" href="https://wa.me/6288804399247?text=Halo%20RIFQ%20OFFICIAL%2C%20saya%20mau%20pesan%20Hoodie%20RIF%20Edition.%20Mohon%20info%20stok%20%26%20cara%20bayar%20resmi." target="_blank" rel="noopener">Pesan via WA</a>
-        </div>
-
-        <div class="merch-card">
-          <div>
-            <strong>Stiker Pack 7 Kru</strong>
-            <div class="price">Rp 35.000</div>
-            <p class="muted">Koleksi karakter RIF, NARA, AISYA, BIMO, YUKI, RAKA, KIKO.</p>
-          </div>
-          <a class="btn btn-gold" href="https://wa.me/6288804399247?text=Halo%20RIFQ%20OFFICIAL%2C%20saya%20mau%20pesan%20Stiker%20Pack%207%20Kru.%20Mohon%20info%20stok%20%26%20cara%20bayar%20resmi." target="_blank" rel="noopener">Pesan via WA</a>
-        </div>
-      </div>
-
-      <div class="wa-note">
-        <p class="muted">
-          <strong>Pemesanan Aman via WhatsApp:</strong> Klik <strong>Pesan via WA</strong> pada produk pilihanmu. Admin akan mengonfirmasi stok, ukuran, ongkir, dan detail pembayaran resmi langsung di chat pribadi.
-        </p>
-      </div>
+      <h2>Merchant Resmi</h2>
+      <div class="merch-grid" id="merch-list"></div>
     </section>
 
-    <footer>
-      REAL PEOPLE – ANIME CHARACTERS – CREATIVE STORIES • rifq-official.my.id[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)
-    </footer>
-  </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 RIFQ OFFICIAL — rifq-official.my.id
+    </div>
+  </footer>
+
+  <script>
+    const WA_NUMBER = "6288804399247";
+
+    // EDIT DAFTAR EPISODE DI SINI
+    const DATA_EPISODES = [
+      {
+        title: "RIFQ ANIME COMEDY — Episode Terbaru",
+        desc: "Tonton aksi kocak terbaru dari 7 kru RIFQ OFFICIAL di YouTube, TikTok, Instagram, dan Facebook.",
+        image: "episode-terbaru.jpg",
+        url: "https://www.youtube.com/@rifqofficial03",
+        cta: "Tonton di YouTube"
+      }
+    ];
+
+    // EDIT DAFTAR MERCHANDISE DI SINI
+    const DATA_MERCH = [
+      {
+        name: "Kaos Rifq Official",
+        price: "Rp 120.000",
+        image: "kaos-rifq-official.jpg"
+      },
+      {
+        name: "Hoodie RIF Edition",
+        price: "Rp 250.000",
+        image: "hoodie-rif-edition.jpg"
+      },
+      {
+        name: "Stiker Pack 7 Kru",
+        price: "Rp 35.000",
+        image: "stiker-pack-7-kru.jpg"
+      },
+      {
+        name: "Topi RIFQ OFFICIAL",
+        price: "Rp 75.000",
+        image: "topi-rifq-official.jpg"
+      },
+      {
+        name: "Tumblr / Botol Minum RIFQ",
+        price: "Rp 125.000",
+        image: "tumbler-rifq-official.jpg"
+      }
+    ];
+
+    const episodeContainer = document.getElementById("episode-list");
+    episodeContainer.innerHTML = DATA_EPISODES.map(ep => `
+      <div class="episode-card">
+        <img src="${ep.image}" alt="${ep.title}" />
+        <div class="episode-info">
+          <h3>${ep.title}</h3>
+          <p>${ep.desc}</p>
+          <a class="btn-buy" href="${ep.url}" target="_blank">${ep.cta || "Tonton"}</a>
+        </div>
+      </div>
+    `).join("");
+
+    const merchContainer = document.getElementById("merch-list");
+    merchContainer.innerHTML = DATA_MERCH.map(item => {
+      const pesan = encodeURIComponent(`Halo RIFQ OFFICIAL, saya mau pesan ${item.name} (${item.price})`);
+      return `
+        <div class="merch-card">
+          <img src="${item.image}" alt="${item.name}" />
+          <div class="merch-body">
+            <div class="merch-title">${item.name}</div>
+            <div class="merch-price">${item.price}</div>
+            <a class="btn-buy" href="https://wa.me/${WA_NUMBER}?text=${pesan}" target="_blank">Pesan via WhatsApp</a>
+          </div>
+        </div>
+      `;
+    }).join("");
+  </script>
+
 </body>
 </html>
