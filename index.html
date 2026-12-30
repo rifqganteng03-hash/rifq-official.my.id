@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIFQ OFFICIAL — WE CREATE, WE ENTERTAIN!</title>
+  <style>
+    :root {
+      --bg: #07090f;
+      --card: #0f1524;
+      --blue: #1e6bff;
+      --gold: #f5c451;
+      --text: #f4f7ff;
+      --muted: #a9b5d1;
+      --border: rgba(245, 196, 81, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #132247 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 28px 18px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: rgba(15, 21, 36, 0.85);
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      color: var(--gold);
+      border: 1px solid var(--border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 28px; color: #fff; margin-bottom: 6px; }
+    .tagline { color: var(--gold); font-weight: 600; margin-bottom: 14px; }
+    .socials { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      background: var(--blue);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn-gold { background: var(--gold); color: #07090f; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      font-size: 20px;
+      color: var(--gold);
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding-bottom: 8px;
+    }
+    .crew-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+    }
+    .crew-card {
+      background: rgba(7, 9, 15, 0.7);
+      border: 1px solid rgba(30, 107, 255, 0.35);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      font-weight: 700;
+    }
+    .merch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .merch-card {
+      background: rgba(7, 9, 15, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .price { color: var(--gold); font-weight: 700; font-size: 16px; margin-top: 4px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .wa-note {
+      background: rgba(30, 107, 255, 0.12);
+      border: 1px solid rgba(245, 196, 81, 0.35);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">RIFQ ANIME COMEDY</div>
+      <h1>RIFQ OFFICIAL</h1>
+      <p class="tagline">WE CREATE, WE ENTERTAIN! • Satu Dunia Cerita, Banyak Hiburan!</p>
+      <div class="socials">
+        <a class="btn" href="https://youtube.com/@rifqofficial03" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn" href="https://instagram.com/rifq_official03" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://tiktok.com/@rifq.official2" target="_blank" rel="noopener">TikTok</a>
+        <a class="btn" href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>7 Kru Karakter</h2>
+      <div class="crew-grid">
+        <div class="crew-card">RIF</div>
+        <div class="crew-card">NARA</div>
+        <div class="crew-card">AISYA</div>
+        <div class="crew-card">BIMO</div>
+        <div class="crew-card">YUKI</div>
+        <div class="crew-card">RAKA</div>
+        <div class="crew-card">KIKO</div>
+      </div>
+    </section>
+
+    <section id="merchant">
+      <h2>Merchant RIFQ OFFICIAL</h2>
+      <div class="merch-grid">
+        <div class="merch-card">
+          <div>
+            <strong>Kaos Rifq Official</strong>
+            <div class="price">Rp 120.000</div>
+            <p class="muted">Bahan katun nyaman, edisi kru RIFQ OFFICIAL.</p>
+          </div>
+          <a class="btn btn-gold" href="https://wa.me/6288804399247?text=Halo%20RIFQ%20OFFICIAL%2C%20saya%20mau%20pesan%20Kaos%20Rifq%20Official.%20Mohon%20info%20stok%20%26%20cara%20bayar%20resmi." target="_blank" rel="noopener">Pesan via WA</a>
+        </div>
+
+        <div class="merch-card">
+          <div>
+            <strong>Hoodie RIF Edition</strong>
+            <div class="price">Rp 250.000</div>
+            <p class="muted">Desain biru-hitam-emas dengan logo resmi.</p>
+          </div>
+          <a class="btn btn-gold" href="https://wa.me/6288804399247?text=Halo%20RIFQ%20OFFICIAL%2C%20saya%20mau%20pesan%20Hoodie%20RIF%20Edition.%20Mohon%20info%20stok%20%26%20cara%20bayar%20resmi." target="_blank" rel="noopener">Pesan via WA</a>
+        </div>
+
+        <div class="merch-card">
+          <div>
+            <strong>Stiker Pack 7 Kru</strong>
+            <div class="price">Rp 35.000</div>
+            <p class="muted">Koleksi karakter RIF, NARA, AISYA, BIMO, YUKI, RAKA, KIKO.</p>
+          </div>
+          <a class="btn btn-gold" href="https://wa.me/6288804399247?text=Halo%20RIFQ%20OFFICIAL%2C%20saya%20mau%20pesan%20Stiker%20Pack%207%20Kru.%20Mohon%20info%20stok%20%26%20cara%20bayar%20resmi." target="_blank" rel="noopener">Pesan via WA</a>
+        </div>
+      </div>
+
+      <div class="wa-note">
+        <p class="muted">
+          <strong>Pemesanan Aman via WhatsApp:</strong> Klik <strong>Pesan via WA</strong> pada produk pilihanmu. Admin akan mengonfirmasi stok, ukuran, ongkir, dan detail pembayaran resmi langsung di chat pribadi.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      REAL PEOPLE – ANIME CHARACTERS – CREATIVE STORIES • rifq-official.my.id[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)
+    </footer>
+  </div>
+</body>
+</html>
